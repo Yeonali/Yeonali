@@ -4,20 +4,25 @@
 <!-- INTRO BANNER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:DC0000,65:FF8000,100:0D1117&height=190&section=header&text=HI%2C%20I'M%20NAIM&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%"/>
 
-<!-- BUILDING LINE: ANIMATED -->
+<!-- ANIMATED BUILDING LINE -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=FF8000&center=true&vCenter=true&width=500&lines=Building+things+in+code." alt="Building things in code."/>
 
 <br/><br/>
 
-<!-- ACTUAL F1 CAR ANIMATION -->
-<img src="https://media0.giphy.com/media/v1.Y2lkPTZjMDliOTUyZmF1dGd6ODVscHBwdTRjdGZlZmJyZ2Zna2VzbnBkYzc0MXBkaHdibCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/qJHUdPrLlkX6C57QlZ/giphy.gif" width="400" alt="Red Formula 1 racing car"/>
+<!-- RED F1 CAR - LOOPING ANIMATION -->
+<img src="https://giffiles.alphacoders.com/223/223594.gif" width="400" alt="Red Formula 1 racing car"/>
 
 </div>
 
 <div align="center">
 
-<!-- SECOND BANNER: LIGHTS OUT ANIMATION -->
+<!-- SECOND BANNER: ANIMATED LIGHTS OUT LINE -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=FF8000&center=true&vCenter=true&width=650&lines=It's+lights+out+and+away+we+code!" alt="It's lights out and away we code!"/>
+
+<br/><br/>
+
+<!-- STARTING LIGHTS -->
+<img src="https://media.tenor.com/5zM8r5v9x0AAAAAC/f1-formula1.gif" width="260" alt="F1 starting lights"/>
 
 </div>
 

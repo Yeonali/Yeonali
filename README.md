@@ -9,8 +9,13 @@
 
 <br/><br/>
 
-<!-- RED F1 CAR - LOOPING ANIMATION -->
-<img src="https://giffiles.alphacoders.com/223/223594.gif" width="400" alt="Red Formula 1 racing car"/>
+
+<!-- FERRARI + McLAREN F1 CARS -->
+<div align="center">
+
+<img src="https://giffiles.alphacoders.com/223/223594.gif" width="400" alt="Ferrari F1 car"/>
+
+<img src="PASTE_VERIFIED_MCLAREN_GIF_URL_HERE" width="400" alt="McLaren F1 car"/>
 
 </div>
 

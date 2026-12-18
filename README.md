@@ -1,50 +1,69 @@
+
 <div align="center">
 
-# Hi 👋, I'm Naim
+<!-- FIRST BANNER: INTRO -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:DC0000,65:FF8000,100:0D1117&height=190&section=header&text=HI%2C%20I'M%20NAIM&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%"/>
 
-**Student learning to code and build things**
+<!-- ANIMATED BUILDING LINE -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=FF8000&center=true&vCenter=true&width=500&lines=Building+things+in+code." alt="Building things in code."/>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=yeonali&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
-  <a href="https://github.com/Yeonali">
-    <img src="https://img.shields.io/github/followers/Yeonali?label=Followers&style=for-the-badge&color=181717" alt="Followers" />
-  </a>
-</p>
+<br/><br/>
+
+<!-- F1 CAR -->
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/48/F%C3%B3rmula_1.gif" width="400" alt="Animated Formula 1 car"/>
 
 </div>
 
----
+<div align="center">
 
-### About Me
-- Currently learning **Python, JavaScript, React & SQL**
-- Working on small projects to get better — right now that's **[ApplyTrack](https://github.com/Yeonali/ApplyTrack)**
-- Find me here on **[GitHub](https://github.com/Yeonali)**
+<!-- SECOND BANNER: LIGHTS OUT ANIMATION -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=FF8000&center=true&vCenter=true&width=650&lines=It's+lights+out+and+away+we+code!"/>
 
----
+</div>
 
-### Languages & Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
-
----
-
-### Featured Project
-
-[![ApplyTrack](https://github-readme-stats.vercel.app/api/pin/?username=Yeonali&repo=ApplyTrack&theme=tokyonight&hide_border=true)](https://github.com/Yeonali/ApplyTrack)
-
----
-
-### GitHub Stats
+<!-- CHECKERED DIVIDER -->
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/fire.png" width="100%"/>
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Yeonali&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" alt="Naim's GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yeonali&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+### 🏎️ THE ENGINE ROOM
+
+*The tools behind the scenes.*
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,js,react,html,css,tailwind,mongodb,mysql,git,github,vscode&theme=dark"/>
+
+</div>
+
+<br/>
+
+<!-- RACING STRIPES -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=DC0000&height=5&section=header" width="100%"/>
+
+### 🔧 CURRENTLY IN THE GARAGE
+
+Learning · Experimenting · Building
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FF8000&height=5&section=header" width="100%"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<!-- FINISH LINE -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2500&pause=900&color=DC0000&center=true&vCenter=true&width=500&lines=BOX+BOX...+JUST+KIDDING.;ONE+MORE+COMMIT.;SEE+YOU+AT+THE+CHEQUERED+FLAG." />
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Yeonali&label=PADDOCK+VISITORS&color=FF8000&style=for-the-badge"/>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:DC0000,75:FF8000,100:0D1117&height=120&section=footer" width="100%"/>
+
 </div>

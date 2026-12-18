@@ -10,14 +10,19 @@
 <br/><br/>
 
 
-<!-- FERRARI + McLAREN F1 CARS -->
+<!-- FERRARI + McLAREN -->
 <div align="center">
 
-<img src="https://giffiles.alphacoders.com/223/223594.gif" width="400" alt="Ferrari F1 car"/>
+<img src="https://giffiles.alphacoders.com/223/223594.gif"
+     width="400"
+     alt="Ferrari F1 car"/>
 
-<img src="PASTE_VERIFIED_MCLAREN_GIF_URL_HERE" width="400" alt="McLaren F1 car"/>
+<img src="https://media.giphy.com/media/8FV8V9WYmJo8eJycHw/giphy.gif"
+     width="400"
+     alt="McLaren MCL33 F1 car"/>
 
 </div>
+
 
 <div align="center">
 

@@ -1,23 +1,23 @@
 
 <div align="center">
 
-<!-- FIRST BANNER: INTRO -->
+<!-- INTRO BANNER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:DC0000,65:FF8000,100:0D1117&height=190&section=header&text=HI%2C%20I'M%20NAIM&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%"/>
 
-<!-- ANIMATED BUILDING LINE -->
+<!-- BUILDING LINE: ANIMATED -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=FF8000&center=true&vCenter=true&width=500&lines=Building+things+in+code." alt="Building things in code."/>
 
 <br/><br/>
 
-<!-- F1 CAR -->
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/48/F%C3%B3rmula_1.gif" width="400" alt="Animated Formula 1 car"/>
+<!-- ACTUAL F1 CAR ANIMATION -->
+<img src="https://media0.giphy.com/media/v1.Y2lkPTZjMDliOTUyZmF1dGd6ODVscHBwdTRjdGZlZmJyZ2Zna2VzbnBkYzc0MXBkaHdibCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/qJHUdPrLlkX6C57QlZ/giphy.gif" width="400" alt="Red Formula 1 racing car"/>
 
 </div>
 
 <div align="center">
 
 <!-- SECOND BANNER: LIGHTS OUT ANIMATION -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=FF8000&center=true&vCenter=true&width=650&lines=It's+lights+out+and+away+we+code!"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=FF8000&center=true&vCenter=true&width=650&lines=It's+lights+out+and+away+we+code!" alt="It's lights out and away we code!"/>
 
 </div>
 

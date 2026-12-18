@@ -1,52 +1,50 @@
+<div align="center">
 
+# Hi 👋, I'm Naim
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yeonali&label=Profile%20views&color=0e75b6&style=flat" alt="yeonali" />
+**Student learning to code and build things**
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=yeonali&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/Yeonali">
+    <img src="https://img.shields.io/github/followers/Yeonali?label=Followers&style=for-the-badge&color=181717" alt="Followers" />
+  </a>
+</p>
+
+</div>
+
+---
+
+### About Me
+- Currently learning **Python, JavaScript, React & SQL**
+- Working on small projects to get better — right now that's **[ApplyTrack](https://github.com/Yeonali/ApplyTrack)**
+- Find me here on **[GitHub](https://github.com/Yeonali)**
+
+---
+
+### Languages & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
 ---
 
-<h3 align="left">About me:</h3>
+### Featured Project
 
-<p align="left">
- <h1 align="center">Hi 👋, I'm Naim</h1>
-
-</p>
+[![ApplyTrack](https://github-readme-stats.vercel.app/api/pin/?username=Yeonali&repo=ApplyTrack&theme=tokyonight&hide_border=true)](https://github.com/Yeonali/ApplyTrack)
 
 ---
 
-<h3 align="left">Connect with me:</h3>
+### GitHub Stats
 
-<p align="left">
-  <a href="https://github.com/Yeonali" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-
-<p align="left">
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://www.javascript.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://react.dev/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://www.oracle.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-  </a>
-  <a href="https://github.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="40" height="40"/>
-  </a>
-</p>
-
----
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Yeonali&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" alt="Naim's GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yeonali&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
